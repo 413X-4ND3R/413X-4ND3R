@@ -1,16 +1,21 @@
-## Hi there 👋
+## Hello👋. Welcome to my page.
 
-<!--
-**413X-4ND3R/413X-4ND3R** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+My name is Alexander but people usually call me Alex. I am a student born in 2007 studying in Borås, Sweden.
 
-Here are some ideas to get you started:
+- 🔭 I’m currently working on an UI for an online news-analyzer in HTML/CSS/JS.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
+- 🌱 I’m currently learning some C# in high school, Python as a collage course, some JS in my free time.
+
 - 👯 I’m looking to collaborate on ...
+
 - 🤔 I’m looking for help with ...
+
 - 💬 Ask me about ...
+
 - 📫 How to reach me: ...
-- 😄 Pronouns: ...
+
+- 😄 Pronouns: He/Him
+
 - ⚡ Fun fact: ...
--->
+
+
