@@ -1,6 +1,6 @@
 ## Hello👋. Welcome to my page.
 
-My name is Alexander but people usually call me Alex. I am a student born in 2007 studying in Borås, Sweden.
+My name is Alexander but people usually call me Alex.
 
 - 🔭 I’m currently working on an UI for an online news-analyzer in HTML/CSS/JS.
 
